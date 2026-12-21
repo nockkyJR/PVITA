@@ -1,0 +1,10 @@
+# Text is stored with LF in the repository and checked out with LF (tools on Windows write CRLF).
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.sfo binary
+*.bin binary
+*.pak binary
+*.vpk binary
+*.ttf binary
+*.zip binary

@@ -1,0 +1,33 @@
+name: Idea or feature request
+description: Something PVITA could do, or do better.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. Two things PVITA will not do: ship Sony's logos, fonts, sounds or art,
+        and include or link to games, ROMs or BIOS files.
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should PVITA do? Where would you find it (Home, Game Library, quick menu...)?
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would help
+      description: What you do today without it, and what gets easier with it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example or picture
+      description: Optional. Another launcher or console that does it, a sketch, a screenshot.
+    validations:
+      required: false

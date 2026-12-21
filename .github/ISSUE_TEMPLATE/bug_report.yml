@@ -1,0 +1,95 @@
+name: Bug report
+description: Something in PVITA does not work, looks wrong or crashed.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. The log is the most useful thing you can send:
+        PVITA writes `ux0:data/VitaHome/log.txt` (and `log.old.txt` when the first one gets full).
+        Copy them to your PC with VitaShell's FTP (press SELECT in VitaShell) and drop them below.
+
+        Please do not attach games, ROMs, BIOS files or links to them.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what you saw instead.
+      placeholder: I pressed ✕ on a PSP game on the PSP tab and the screen went black...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: The buttons you pressed, step by step. Say if it happens every time.
+      placeholder: |
+        1. Start PVITA
+        2. Press R twice to the PSP tab
+        3. Press ✕ on the first game
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: PVITA version
+      description: Settings → About.
+      placeholder: "0.5.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in PVITA?
+      options:
+        - Home
+        - Game Library
+        - PSP / PS1 games
+        - Retro games / emulators
+        - Homebrew store
+        - Quick menu / Settings
+        - Customise (names, icons, backgrounds)
+        - Start-up / coming back after a game
+        - Somewhere else
+    validations:
+      required: true
+
+  - type: input
+    id: firmware
+    attributes:
+      label: Vita model and firmware
+      description: For example "PS Vita 2000, 3.65, h-encore²" or "PS TV, 3.60, Ensō".
+    validations:
+      required: true
+
+  - type: textarea
+    id: plugins
+    attributes:
+      label: Related homebrew and plugins
+      description: |
+        What you have that matters here: Return to Launcher, Adrenaline (and RetroFlow Adrenaline
+        Launcher), Emu4Vita++ / RetroArch and other emulators, BetterTrackPlug, Wi-Fi Turbo, and any
+        other plugins in your tai config.
+    validations:
+      required: false
+
+  - type: textarea
+    id: log
+    attributes:
+      label: log.txt
+      description: Drag `log.txt` (and `log.old.txt`) here, or paste the last lines.
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshot or video
+      description: Optional. The Vita's own screenshot (PS + START) is fine.
+    validations:
+      required: false

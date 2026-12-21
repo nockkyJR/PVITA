@@ -1,0 +1,295 @@
+# Atari ST games that stop at the desktop (tools/st_boot_check.py): file name<TAB>programs
+10th Frame	BOWL.PRG
+1st Division Manager	FOOTBALL.PRG
+3-D Break Thru	SBREAK.TOS
+8 Ball	8BALL.PRG
+A Mind Forever Voyaging	AMFV.PRG
+A Question of Sport	QUESTION.PRG
+Advanced Fruit Machine Simulator	FRUIT.TOS
+Affaire, L'	L_AFFAIR\AFFAIRE.PRG
+Africa Korps	AFK.PRG, EIGHTH.PRG, MENU.PRG
+Air Warrior	AIR.PRG
+Alf - The First Adventure	ALF.PRG
+Alphamax	ALPHAMAX.PRG
+Altair	ALTAIR.PRG
+Amazing Spider-Man and Captain America in Doctor Doom's Revenge, The	DOOM.PRG
+Ammotrack	AMMO.TOS
+Andes Attack	ANDES.PRG
+Apache Flight	QUARTEX.PRG
+Archipelagos	ARCHIPEL.PRG
+Arkanoid III	ARKANOID.PRG
+Asgard	ASG.PRG
+Astate	ASTATE.PRG
+Asterix et le Coup du Menhir	LOADER.PRG
+Atax	ATAX.PRG
+Atomino	ATOMINO.TOS
+B.A.T	BAT.PRG, CREATION.PRG, GAME.PRG
+Baker Street Detective	BAKERST.PRG
+Balance of Power	T.PRG, B.PRG
+Balance of Power - The 1990 Edition	BOP.PRG
+Bard's Tale, The	BARD.PRG
+Battle Chess	BATCHESS.PRG
+Battle of the Atlantic - The Ocean Lifeline v4.0P	BOTA.PRG
+Belote	BELOTE.PRG
+Better Dead Than Alien!	BDTA.PRG
+Beyond Zork	BEYONDZ.PRG
+Beyond the Titanic	SIERRA.PRG
+Bivouac	BIVOUAC.PRG
+Black Cauldron, The	BC.PRG
+Blackscar Mountain	BLACK.PRG, OLD_4DE.PRG
+Blastaball	BLASTA_B.PRG
+Blinky's Scary School	BLINKY.PRG
+Blue Angel 69	B_ANGEL.PRG
+Bob Morane - Chevalerie 1	MORANE_2.PRG
+Bob Winner	BOB.PRG
+Bomber Command	BOMBER.PRG
+Bombjack	BJ.PRG
+Borodino	BORODINO.PRG
+Boulder Dash Construction Kit	BOULDER.PRG, BOULDER.TOS, EDIT.PRG, LDR.TOS, LOADER.TOS
+Bubble Ghost	GHOST.PRG
+Bubble Trouble	BUBBLE.PRG
+Bumpy	BUMPY\BUMPY.PRG
+Captain America Defies the Doom Tube	CAPTAIN.PRG
+Captain Blood	BLOOD.PRG
+Captain Dynamo	DYNAMO.PRG
+Cards v2.0	CARDS.PRG
+Carrier Command	CARRIER.TOS
+Chamonix Challenge	TATOU.PRG
+Chase	CHASE.PRG
+Chess Player 2150	CHESS.PRG
+Chessmaster 2000	CMASTER.PRG
+Code Route	CD.PRG
+Colonel's Bequest, The	MUSIC.PRG, SIERRA.PRG
+Cops and Robbers	COPSNROB.PRG
+Crack'ed	CRACK'ED.PRG
+Crimson Crown	OPENME.PRG
+Cyberdrome	CBD_DEMO.PRG
+Dames Grand-Maitre	DAME.TOS
+Dangimere II - The Dungeon	DUNGEON.PRG
+Dark Castle	DC.PRG
+Dark-Sat	DARKSAT.PRG
+Days of Thunder	BBC27C\CONTACT.PRG
+Defender of the Crown	DOC.TOS
+Deja Vu II	DVII.PRG
+Doctor Doom's Revenge	DOOM.PRG
+Dominium	DOMINIUM.PRG
+Donald Duck's Playground	DP.PRG
+Dozer	DOZER.TOS
+Drachen von Laas, Die	LAAS.TOS
+Dragonlord	PROGPRI2.PRG, LOGOSPC.PRG, CHARGEU1.TOS
+Dreadnoughts	DNOUGHTS.PRG
+Driller	DRILLER\PLAYSEQ.PRG, DRILLER\X.PRG
+Droid	DROID.PRG
+Duck Dash	DUCKDASH.PRG
+Duckula II	LOADER.PRG
+Dugger	DUGGER.PRG
+Electronic Pool	COLOR.PRG, MONO.PRG
+Elemental	ELEMENTA.PRG
+Emmanuelle	LOADER.PRG
+Enchanter	ENCHANTE.PRG
+Enemy War	EWARSTPC.PRG, EWAR_ST.PRG
+England Team Manager	MANAGER.PRG
+Entombed	ENTOMBED.PRG
+Escape from the Planet of the Robot Monsters	ESCAPE.PRG
+Espacial	ESPACIAL.PRG
+Esprit	ESPRIT.PRG
+Explora - Time run	CHRONO.PRG, EXPLORA.PRG
+Explora II	EXPLORA.PRG
+Fahrenheit 451	451.PRG
+Fetiche Maya, Le	MAYA.PRG, FETICHE.PRG
+Fire Brigade v1.11	FB.PRG
+Fire Snare	FIRSNARE.PRG
+Firezone	FZ.PRG, GEN.PRG
+Fish! v1.00	GAME.TOS
+Fleas	FLEAS\FLEAS.PRG
+Flip-Flop	HIGH_RES\FLIPFLOP.PRG, MID_RES\FLIPFLOP.PRG
+Flipside v1.1	FLIPSIDE.PRG
+Freedom - Les Guerriers de l'Ombre	LOADER.PRG
+Frontline	FRONTLIN\FRONT.PRG
+Fulltron v1.0	FULLTRON.PRG
+Fuzzball	FUZZBALL\FUZZBALL.PRG, FUZZBALL\STSPEECH.PRG
+Gato - WWII Submarine Simulator	GATO\GATO.PRG
+Gettysburg	CIVILWAR.PRG, MUSIC.PRG
+Gilbert	GILBERT\GILBERT.PRG
+Goldrunner	GOLDRUN\GOLDRUN.PRG, GOLDRUN\INSTRUCT.PRG
+Gran-Prix	G_PRIX21.PRG
+Grand Prix 500cc	GP.PRG
+Great Giana Sisters, The	GIANNA.PRG
+Great Napoleonic Battles Game	BATTLES.PRG
+Greed v2.0c	GREED.TOS
+Guild of Thieves, The	GAME.TOS
+Gunship	GUNSHIP.PRG
+Hack	HACK.TOS
+Hangabout	HANG.PRG
+Hanse	HANSE.PRG
+Hardball	HARDBALL.PRG
+Heavy Bunch, The v1.03	BUN1MEG.PRG
+Hellowoon - Das Geheimnis des Zauberstabs v0.4	HELLOWN.PRG
+Herman	HERMAN.TOS
+Hero Quest Extension Pack - Court of the Witchlord	WITCHLRD.PRG
+Hexapawn	HEXAPAWN.PRG
+Hollywood Hijinx	HOLLYHIJ\HIJINX.PRG
+Hollywood Poker Pro	HOLLY\HOLLY.TOS
+Hot Wheels	EDITOR.PRG, HOTWHEEL.PRG
+Hoyle Book of Games - Volume 2 - Solitaire v1.001.017	MUSIC.PRG, SIERRA.PRG
+Hunter	HUNTER.PRG
+Impact!	IMPACT\DESIGNER.PRG, IMPACT\LOADER.PRG
+Indiana Jones et la Derniere Croisade	INDY.PRG
+International Karate +	IK+.PRG
+Iron Lord	IRONLORD.TOS
+It can't be done	ICBD_DEM.TOS
+Iznogoud	TATOU.PRG
+Jeopardy v1.0	JEOPARDY\JEOPARDY.PRG
+Joker Poker	ATJPOKER.PRG
+Kalhaan	KHALAAN.PRG
+Khalaan	JUMBO.PRG, KHALAAN.PRG
+Kid Kong	KID_KONG.TOS
+Killdozers	KILLDOZE\KILLDOZ.PRG
+King's Quest	SIERRA.PRG
+King's Quest 2 - Romancing The Throne	KQ.PRG
+King's Quest 3 - To heir is human	SIERRA.PRG
+Knights of the Sky	INSTALL.PRG, KNIGHTS.PRG
+Labyrinth	LABYRNTH\LABY.PRG, LABYRNTH\LOADPIC.PRG
+Laserchess	LAZER\LASER.PRG
+Leader Board Pro Golf Simulator Tournament Disk 1	TOURNAME\TOURN_1.PRG
+Lee Enfield in an Amazon Adventure	TATOU.PRG
+Leisure Suit Larry 2 - Leisure Suit Larry Goes Looking For Love - In Several Wrong Places -	MUSIC.PRG, SIERRA.PRG, INSTALLH.TTP
+Leisure Suit Larry in the Land of the Lounge Lizards	INSTALLH.TTP, SIERRA.PRG
+Lobber	LOBBER.PRG
+Loom	LOOM.PRG
+Looped	LOOPED\LOOPED.PRG
+Lucky Luke - Nitroglycerine	LUCKY.PRG
+Luxor	LUXOR.PRG
+Macadam Bumper	MACADAM.PRG
+Machtkampf	MACHT\MACHT.PRG
+Mad Show	MADSHOW.PRG
+Mafdet and the Book of the Dead	MAFDET.PRG
+Manhunter 2 - San Francisco v1.0	SIERRA.PRG, INSTALLH.TTP
+Maniac Mansion	MANIAC.PRG
+Mapper	PLATFORM\GAME_STE.PRG, PLATFORM\PLATFORM.PRG
+Marche a l'Ombre	RENAUD.PRG
+Massacre dans la 520e Dimension	MASSACRE.PRG
+Mastermind	CLR_CODE.PRG
+Masters of Chaos	MOC.PRG
+Maxi Bourse International	MB.TOS
+Maze, The	MAZEHIGH.PRG
+Mercenary - Escape From Targ	ESCAPE.TOS
+Meurtres en Serie	DIGIT.PRG, JEU.PRG, DEMO.PRG
+Midi Maze	MIDIMAZE.PRG
+Midibattle	MIDIST.PRG, MIDISTE.PRG
+Millenium 2.2	EXEC.TOS
+Mindshadow	MINDSHDW.PRG
+Mindwheel	GO.PRG
+Mine Sweeper	SWEEPER\SWEEPER.PRG
+Mine Sweeper - The Directors Cut	SWEEP\SWEEP.PRG
+Minesweeper v1.0	MINE.PRG
+Mission	MISSION\MISSION.PRG
+Mission Elevator	ELEVATOR.PRG
+Moonbase	MOONBASE\MOONBASE.PRG
+Moonpatrol	MOONPATR\MOONPTRL.PRG
+Mosaic	MOSAIC\MOSAIC.PRG
+Motorcycle	MOTOR_CY\MOTOR.PRG
+Mr. Tiler's Apprentice	MRTS_APP.PRG
+Mystic Realm	MYSTIC.PRG
+Napoleon I	STRATNAP.PRG, VICTORY.PRG, LOADNAP.PRG, BTTLENAP.PRG, CAMPAIGN.PRG
+Nibblers	NIBBLERS.TOS
+Night Raider	RAIDER.PRG
+Nil Dieu Vivant	JUMBO.PRG, NIL.PRG
+Nine Princes in Amber	AMBER.PRG
+Omar Sharif's Bridge	BRIDGE.PRG, INSTALL.PRG
+Operation Stealth	DELPHINE.PRG, INSTALLE.PRG
+Operation- Cleanstreets	OCS.PRG
+Orbiter v1.01	ORBITER.PRG
+Othello Killer	OTHELLO.PRG, REVERSI.PRG
+Outcast	OUTCAST_.PRG, RENMUSIC.PRG
+Oxyd	OXYD.PRG
+Pandora	PANDORA2.TOS
+Parasol Stars	PSX.PRG
+Passagers du Vent I, Les	LPDV.PRG
+Passengers on the Wind, The	LPDV.PRG
+Pawn, The	THE_PAWN.TOS
+Peggammon	PEGGAMON.PRG
+Perfect Match v2.0	MATCH.PRG, MAKER.PRG
+Perry Mason- The Case of the Mandarin Murder	PMN.PRG
+Phantasie III - The Wrath of Nikademus	PHANT_3.PRG
+Pinball Wizard	PINBALL.PRG
+Populous II	CREDITS.TOS, INSTALL.TOS, LOADER.PRG, POP2.TOS
+Portes du Temps, Les	LEGEND.PRG
+Power 4 Strikes Back v1.17	LOADER.PRG, P4SBLOAD.PRG, POWER4.PRG, POWERDEM.PRG
+Power Struggle	POWERST.PRG
+Power Up	POWER_UP.PRG
+Prince of Persia	POP.TOS
+Prohibition	PROHIB\PROHIB.PRG
+Psion Chess v2.01	CHESS\CHESS.PRG
+Punisher, The	PUNIS_TR.PRG
+Purple Saturn Day	PURPLE.PRG
+QBall	QBALL.PRG
+Qin	QIN.PRG
+Quadralien	QUAD.PRG
+Quink	QUINK.PRG
+Railroad Tycoon v755.01	GAME.PRG, RINSTALL.PRG
+Real Ghostbusters, The	DRIVIN.PRG, ENDGAM.PRG, GBUSTERS.PRG, LEVEL0.PRG, LEVEL1.PRG, LEVEL2.PRG, LEVEL3.PRG, LEVEL4.PRG, LEVEL5.PRG, LEVEL6.PRG, LEVEL7.PRG, LEVEL8.PRG, LEVEL9.PRG, LEVELA.PRG, TITLE.PRG
+Rebellion	REBELION.PRG
+Reisende im Wind II	RIW2.PRG
+Revenge of the Mutant Camels	REV512\REVSTE.TOS
+Risk v1.9	RISK.PRG
+Robotz	ROBOTZ.TOS
+Rocket Ranger	RR.PRG
+Rody & Mastico II	AAA.PRG, RODY_2.PRG
+Rollercoaster Experience, The	COL_DEMO.PRG, SW_DEMO.PRG
+Rosemary Raccoon's Strip Game	ROSEMARY\ROSEMARY.PRG
+S.D.I	SDI.PRG
+ST-Shuffleboard v1.1	SHUFFLE.PRG
+Secret England	VILLEA12.PRG, VILLEB12.PRG, VILLEC12.PRG, VILLED12.PRG, VILLEE12.PRG, VILLEF12.PRG, SECRET.PRG
+Secret of Monkey Island, The	MONKEY.PRG
+Sentinel, The	SENTINEL.PRG
+Shadowgate	SG.PRG
+Sheer Agony	SHEER.PRG
+Silent Service II	COPYHALL.TOS, GAME.PRG, MUSIC.PRG, INSTALL.PRG
+Sim City	SIMCITY.PRG
+Sky High Stuntman	STUNT.PRG
+Sorcerer	SORCERER.PRG
+Space Invaders	INVADERS.TOS
+Space Quest - The Serien Encounter v1.1a	SPACEQUE\SPACEQUE.PRG
+Space Quest II - Vohaul's Revenge	INSTALLH.TTP, SIERRA.PRG
+Space Racer	SPACERAC\RACER.PRG
+SpySnatcher	PLAY.PRG
+Starbyte Super Soccer	STARSOCC\SSS.PRG
+Stationfall	STATIONF.PRG
+Strip Poker II	DPOKER.PRG
+Strong Lines	STRONG_L.PRG
+Sub Battle Simulator	SUBBATSM.PRG
+Sundog - Frozen Legacy v3.0	SUNDOG.PRG
+Super Soccer	SSS\SSS.PRG
+Sword Of Kadash	KADASH.PRG
+Tanglewood	TW.PRG
+Targhan	TARGHAN.PRG
+Tarot v2.1	TAROT21\TAROT2X1.PRG
+Team Suzuki	TEAM_SUZ.PRG
+Techmate	TECHMATE\TECHMATE.PRG
+Teenage Queen	CARTE.PRG
+Teller, The	MS.PRG, TELLER.PRG
+Tex McPhilip - Quest for the Papacy	SIERRA.PRG
+Their Finest Hour - The Battle of Britain	BOB.PRG, MB.PRG
+Time Runner	RUNNER.PRG
+Titan	TITAN.TOS
+Transylvania	OPENME.PRG
+Turbo ST	TURBO_ST.PRG
+Turks' Quest - Heir to the Planet	SIERRA.PRG
+Two on Two	BASKET.PRG
+UMS	UMS.PRG
+Ultima VI - The False Prophet	LOADER.PRG, U.PRG
+Under the Ice	EMBLEMES.TOS, UNDERICE.PRG
+Universal Military Simulator 2, The - Nations at War	UMS21040.PRG, UMSINTRO.PRG, UMS2.PRG
+Utopos v1.61	UTOPOS16.PRG
+Veteran	VETERAN.PRG
+Voyageurs du Temps, Les	DELPHINE.PRG
+WWF	WWF_BOSS.PRG
+Wall Street Wizard	WSW_SCED.TOS
+Wall Street Wizard - Scenario Editor	WSW_SCED.TOS
+Warlock's Quest	ERE.PRG
+Waterloo	WATERLOO.PRG
+Windsurf Willy	WILLY.PRG
+Xenakis	XENAKYS.PRG
+Xor	XOR.PRG
+Ynis Witrin	START_UP.PRG, YNIS.PRG
